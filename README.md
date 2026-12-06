@@ -2,7 +2,9 @@
 
 3–8 насны хүүхдэд үсэглэхээс эхлээд зөв бичгийн дүрэм хүртэл заах, интернэтгүй ажилладаг тоглоом.
 
-**Татах:** [zov-biche.apk](https://github.com/BobFisher2008/zov-biche-app/releases/latest/download/zov-biche.apk)
+**Тоглох, утсан дээр хадгалах:** https://bobfisher2008.github.io/zov-biche-app/app/ (нээгээд «Нүүр дэлгэцэнд нэмэх»)
+
+**Android апп татах:** [zov-biche.apk](https://github.com/BobFisher2008/zov-biche-app/releases/latest/download/zov-biche.apk)
 (хамгийн сүүлийн хувилбар) · Хуудас: https://bobfisher2008.github.io/zov-biche-app/
 
 ## Суулгах
