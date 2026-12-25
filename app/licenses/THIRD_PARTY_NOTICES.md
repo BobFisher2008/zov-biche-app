@@ -9,8 +9,16 @@ copyleft: it applies to the dictionary and Hunspell files only, not to our code)
 | dict-mn (mn_MN.aff, mn_MN.dic) | 2026.09.21 | MPL-2.0 (versions up to 2026.09.07 were LPPL 1.3c) | Dictionary data, shipped unmodified in `dict/` | https://github.com/bataak/dict-mn |
 | Hunspell | 1.7.3 | Tri-license MPL 1.1 / GPL 2.0 / LGPL 2.1 (used under MPL 1.1) | Spellchecking engine, compiled to WebAssembly, unmodified | https://github.com/hunspell/hunspell |
 | @farscrl/hunspell-wasm | 1.0.1 | MIT | JS/WASM bindings for Hunspell (embedded WASM) | https://github.com/farscrl/hunspell-wasm |
+| Andika (6 woff2 files) | 6.x subset | SIL OFL 1.1 | Lettering of the kids' app (`src/kids/fonts/`) | https://software.sil.org/andika/ |
+| OronTTS (voice, output only) | 2026 | CC-BY-4.0, see the note below | Made the computer-voice recordings in `src/kids/audio/generated/` | https://huggingface.co/btsee/oron-tts |
 
 Notes
+
+- **The recordings are for preview and testing.** OronTTS is published as CC-BY-4.0, but it is a
+  finetune of F5-TTS, whose weights are CC-BY-NC-4.0 (not for commercial use), and its two voices come
+  from Common Voice speakers. They are only in
+  the preview build (`npm run build:games:voice`), never in `npm run build:games`. Replace the recordings with a person's before a public or commercial
+  release (`docs/kids/VOICE.md`). The model itself is not in this repository or in the app.
 
 - MPL-2.0 (dict-mn) and MPL-1.1 (Hunspell) are file-level copyleft. Both are
   distributed unmodified; their full source is available at the URLs above.
