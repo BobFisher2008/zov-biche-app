@@ -3,41 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Зөв бичье! — Android тоглоом татах</title>
-<meta name="description" content="3–8 насны хүүхдэд үсэглэхээс зөв бичгийн дүрэм хүртэл заах, интернэтгүй ажилладаг Android тоглоом.">
+<title>Зөв бичье! — үсэг сурах, зөв бичих тоглоом</title>
+<meta name="description" content="3–8 насны хүүхдэд монгол кирилл 35 үсэг, зөв бичгийн дүрэм заах, интернэтгүй ажилладаг тоглоом.">
 <style>
-  :root { --sun: #ffd23f; --blue: #2f80ed; --ink: #1c2a44; --soft: #5a6b85; --sky: #eaf5ff; --line: #d4e4f5; }
+  :root { --go: #c9470f; --ink: #2b2450; --soft: #5d5878; --sky: #9fdcf5; --grass: #5db56a; --paper: #eef9e9; --line: #d3e8cd; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--sky); }
-  header { background: var(--sun); padding: 32px 20px 40px; border-radius: 0 0 32px 32px; text-align: center; }
+  body { margin: 0; font: 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: linear-gradient(var(--sky), #e3f7fd); padding: 28px 20px 0; text-align: center; overflow: hidden; }
   h1 { margin: 0; font-size: 44px; }
   header p { margin: 8px 0 0; font-size: 20px; }
   main { max-width: 560px; margin: 0 auto; padding: 24px 20px 48px; }
-  .owl { font-size: 72px; text-align: center; margin: 4px 0 8px; }
-  .btn { display: block; text-align: center; background: var(--blue); color: #fff; text-decoration: none; font-weight: 700; font-size: 24px; padding: 20px; border-radius: 22px; }
+  .scene { position: relative; margin: 8px -20px 0; }
+  .scene::before { content: ""; position: absolute; left: -10%; right: -10%; bottom: -40px; height: 96px; background: var(--grass); border-radius: 50% 50% 0 0 / 60px 60px 0 0; }
+  .scene svg { position: relative; display: block; width: 170px; height: 178px; margin: 0 auto; }
+  .btn { display: block; text-align: center; background: var(--go); color: #fff; text-decoration: none; font-weight: 700; font-size: 24px; padding: 20px; border-radius: 22px; }
   .btn.alt { background: #fff; color: var(--ink); border: 3px solid var(--line); margin-top: 18px; font-size: 20px; padding: 16px; }
   .btn:focus-visible { outline: 4px solid var(--ink); outline-offset: 3px; }
   .small { text-align: center; color: var(--soft); font-size: 15px; margin: 10px 0 0; }
   section { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 18px 22px; margin-top: 22px; }
   h2 { margin: 0 0 8px; font-size: 21px; }
+  .keep { white-space: nowrap; }
   h3 { margin: 14px 0 4px; font-size: 17px; }
   ol, ul { margin: 0; padding-left: 22px; }
   li { margin: 6px 0; }
   footer { text-align: center; color: var(--soft); font-size: 14px; padding: 0 20px 32px; }
-  a { color: var(--blue); }
+  a { color: #a83a0a; }
 </style>
 </head>
 <body>
 <header>
   <h1>Зөв бичье!</h1>
-  <p>Үсгээс эхлээд зөв бичих дүрэм хүртэл. 3–8 насны хүүхдэд.</p>
+  <p>35 үсгээ сурч, зөв бичиж сурна. <span class="keep">3–8 насны хүүхдэд.</span></p>
+  <div class="scene" aria-hidden="true"><svg viewBox="0 0 200 210" class="botgo idle" aria-hidden="true">
+<ellipse cx="104" cy="200" rx="66" ry="7" fill="#2b2350" opacity=".14"/>
+<g class="b-body">
+ <path class="b-tail" d="M158 128c16 2 18 18 12 28" fill="none" stroke="#c07f3c" stroke-width="7" stroke-linecap="round"/><circle class="b-tail" cx="169" cy="158" r="7" fill="#8a5530"/>
+ <g fill="#c98a45"><rect x="78" y="150" width="17" height="48" rx="8"/><rect x="134" y="150" width="17" height="48" rx="8"/></g>
+ <path d="M58 140c0-24 8-34 22-38 4-22 24-26 32-6 6 8 10 8 16 0 10-18 30-12 32 10 6 6 8 18 8 32 0 24-22 34-54 34s-56-8-56-32z" fill="#efb56a"/>
+ <path d="M150 90c6 4 10 10 10 16 6 6 8 18 8 32 0 24-22 34-54 34-10 0-20-1-28-3 50 2 76-26 64-79z" fill="#d99a4e"/>
+ <path d="M80 104c2-26 26-30 33-6-8 10-26 12-33 6zM128 96c10-20 32-10 32 12-10 6-26 0-32-12z" fill="#9c5f33"/>
+ <path d="M84 98c-2-8 3-14 8-16M96 82c3-6 9-4 12 2M134 92c1-7 7-11 11-10M148 84c6-1 9 5 9 10" stroke="#b9763f" stroke-width="5" stroke-linecap="round" fill="none"/>
+ <g fill="#efb56a"><rect x="64" y="152" width="18" height="48" rx="8"/><rect x="120" y="152" width="18" height="48" rx="8"/></g>
+ <g fill="#8a5530"><rect x="63" y="190" width="20" height="10" rx="4"/><rect x="119" y="190" width="20" height="10" rx="4"/><rect x="77" y="189" width="19" height="10" rx="4"/><rect x="133" y="189" width="19" height="10" rx="4"/></g>
+</g>
+<g class="b-head">
+ <path d="M42 84c-4 26 4 56 32 62 14 2 20-14 12-26-10-12-8-26-6-40z" fill="#efb56a"/>
+ <path d="M48 118c12 10 28 8 40-2l3 11c-12 11-28 12-41 3z" fill="#2f86d6"/><path d="M50 126l-8 22 12-4 6 10 6-24z" fill="#58b7ec"/>
+ <path class="b-ear" d="M76 38c8-12 20-12 24-8-2 12-10 18-20 18z" fill="#d99a4e"/><path class="b-ear" d="M30 36C22 24 12 26 8 30c4 10 12 16 22 16z" fill="#d99a4e"/>
+ <path d="M52 20c26 0 36 18 34 38-1 10-4 16-6 22-2 14-12 24-30 24S20 92 20 78c-2-8-2-14-2-22 0-22 12-36 34-36z" fill="#efb56a"/>
+ <path d="M72 26c12 8 15 20 14 32-1 10-4 16-6 22-2 14-12 24-30 24-4 0-8-1-12-2 30-4 40-40 34-76z" fill="#d99a4e" opacity=".75"/>
+ <ellipse cx="48" cy="82" rx="28" ry="20" fill="#ffe3b5"/>
+ <path d="M34 26c2-14 14-20 20-18-2 4-1 6 1 8 4-6 12-6 15-2-4 3-4 6-2 10 4 2 5 6 3 9-10-6-26-8-37-7z" fill="#9c5f33"/>
+ <g class="b-eyes"><ellipse cx="35" cy="54" rx="6" ry="8" fill="#2b2350"/><ellipse cx="67" cy="54" rx="6" ry="8" fill="#2b2350"/><circle cx="33" cy="50" r="2.400" fill="#fff"/><circle cx="65" cy="50" r="2.400" fill="#fff"/></g>
+ <g class="b-lids" fill="none" stroke="#2b2350" stroke-width="4" stroke-linecap="round"><path d="M28 55q7 6 14 0M60 55q7 6 14 0"/></g>
+ <path d="M28 41q6-6 13-3M61 38q7-3 13 3" stroke="#8a5530" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+ <circle cx="26" cy="70" r="5.500" fill="#ff9f7a" opacity=".8"/><circle cx="72" cy="70" r="5.500" fill="#ff9f7a" opacity=".8"/>
+ <path d="M41 74q2-3 4 0M53 74q2-3 4 0" stroke="#8a5530" stroke-width="3" stroke-linecap="round" fill="none"/>
+ <path class="b-smile" d="M36 85q12 11 25 0" stroke="#2b2350" stroke-width="3.500" stroke-linecap="round" fill="none"/>
+ <path class="b-mouth" d="M37 84q12 3 23 0c0 12-6 16-12 16s-11-5-11-16z" fill="#2b2350"/><path class="b-mouth" d="M42 95c3-4 9-4 12-1-2 4-10 5-12 1z" fill="#f0708a"/>
+</g></svg></div>
 </header>
 <main>
-  <div class="owl" aria-hidden="true">🦉</div>
   <a class="btn" href="app/">▶ Тоглох, утсан дээр хадгалах</a>
   <p class="small">Ямар ч утас, таблет, компьютер (Android, iPhone) · нэг удаа интернэттэй нээгээд дараа нь интернэтгүй тоглоно</p>
   <a class="btn alt" href="https://github.com/BobFisher2008/zov-biche-app/releases/latest/download/zov-biche.apk">📥 Android апп татах (APK)</a>
-  <p class="small">Android 7.0 ба түүнээс шинэ · ойролцоогоор 1 МБ</p>
+  <p class="small">Android 7.0 ба түүнээс шинэ · ойролцоогоор <span class="keep">1 МБ</span><br>Үсэг сурах хэсэг 2.0.0 хувилбараас эхлэн бий. «Тоглох» товчоор одоо ч тоглож болно.</p>
+
+  <section>
+    <h2>Юу заадаг вэ</h2>
+    <h3>Үсэг сурах</h3>
+    <ul>
+      <li>Монгол кирилл 35 үсэг. Хүүхэд үсэгтэй танилцаж, хуруугаараа зурж бичиж, олж, эхний үгээ угсарна.</li>
+      <li>Дөрвөн жижиг тоглоом: алим өгөх, хос олох, үсэг хайх, зураг эвлүүлэх. Цаг хязгаарлахгүй, хожигдохгүй.</li>
+      <li>Үсэг бүрд наалт цуглуулна. Мартаж магадгүй үсэг хэд хоногийн дараа давтагдана.</li>
+      <li>Эцэг эх, багш нарт зориулсан хуудас: аль үсгийг сурсан, алийг нь давтах хэрэгтэйг харуулна.</li>
+    </ul>
+    <h3>Зөв бичих</h3>
+    <ul>
+      <li>10 түвшин: үсэг таних, үг угсрах, дутуу үсэг нөхөх, урт эгшиг, зөв бичлэг, уу/үү, бэ/вэ, том үсэг.</li>
+      <li>Түвшнийг насаар биш, хүүхдийн хариултаар тогтооно. Хэцүү бол илүү амархан түвшин санал болгоно.</li>
+      <li>Бүх асуулт, хариултыг монгол хэлний зөв бичгийн шалгагчаар шалгасан.</li>
+    </ul>
+    <p class="small">Одоогоор дуу хоолойгүй. Уншиж чадахгүй хүүхэдтэй эхэндээ хамт тоглоорой.</p>
+  </section>
 
   <section>
     <h2>Утсан дээр хадгалах (линкээр)</h2>
@@ -58,24 +106,6 @@
       <li>«Суулгах» дарна. Дэлгэц дээр «Зөв бичье!» гарч ирнэ.</li>
     </ol>
     <p class="small">Шинэ хувилбар гарвал энэ хуудаснаас дахин татаж суулгахад оноо хадгалагдана.</p>
-  </section>
-
-  <section>
-    <h2>Юу заадаг вэ</h2>
-    <h3>Үсэг сурах</h3>
-    <ul>
-      <li>Монгол кирилл 35 үсэг. Хүүхэд үсэгтэй танилцаж, хуруугаараа зурж бичиж, олж, эхний үгээ угсарна.</li>
-      <li>Дөрвөн жижиг тоглоом: алим өгөх, хос олох, үсэг хайх, зураг эвлүүлэх. Цаг хязгаарлахгүй, хожигдохгүй.</li>
-      <li>Үсэг бүрд наалт цуглуулна. Мартаж магадгүй үсэг хэд хоногийн дараа давтагдана.</li>
-      <li>Эцэг эх, багш нарт зориулсан хуудас: аль үсгийг сурсан, алийг нь давтах хэрэгтэйг харуулна.</li>
-    </ul>
-    <h3>Зөв бичих</h3>
-    <ul>
-      <li>10 түвшин: үсэг таних, үг угсрах, дутуу үсэг нөхөх, урт эгшиг, зөв бичлэг, уу/үү, бэ/вэ, том үсэг.</li>
-      <li>Түвшнийг насаар биш, хүүхдийн хариултаар тогтооно. Хэцүү бол илүү амархан түвшин санал болгоно.</li>
-      <li>Бүх асуулт, хариултыг монгол хэлний зөв бичгийн шалгагчаар шалгасан.</li>
-    </ul>
-    <p class="small">Одоогоор дуу хоолойгүй. Уншиж чадахгүй хүүхэдтэй эхэндээ хамт тоглоорой. Үсэг сурах хэсэг Android аппын 2.0.0 хувилбараас эхлэн бий.</p>
   </section>
 
   <section>
