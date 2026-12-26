@@ -203,6 +203,7 @@
     finish();
     onTalk(false);
   }
+  var source = (id) => `audio/${fileOf(id)}.mp3`;
   var finish = () => {
   };
   function playOne(src) {
@@ -233,7 +234,7 @@
     onTalk(true);
     for (const id of ids) {
       if (mine !== turn) return;
-      await playOne(`audio/${fileOf(id)}.mp3`);
+      await playOne(source(id));
     }
     if (mine === turn) onTalk(false);
   }
@@ -396,7 +397,6 @@
         <button class="btn alt small" id="replace">\u0422\u04AF\u0432\u0448\u0438\u043D \u0434\u0430\u0445\u0438\u043D \u0442\u043E\u0433\u0442\u043E\u043E\u0445</button>
         <button class="btn alt small" id="reset">\u0411\u04AF\u0433\u0434\u0438\u0439\u0433 \u044D\u0445\u043D\u044D\u044D\u0441 \u043D\u044C</button>
       </div>
-      <p lang="en">Spelling game for ages 3\u20138: 10 levels from letters to spelling rules, with a placement test. Every answer is checked by the Mongolian spellchecker. Works offline; progress is kept on this device only.</p>
       <footer>\u0422\u043E\u043B\u044C: dict-mn (MPL-2.0)-\u0438\u0439\u0433 2018 \u043E\u043D\u044B \u0436\u0443\u0440\u0430\u043C\u043B\u0430\u0441\u0430\u043D \u0442\u043E\u043B\u0438\u0439\u043D \u0434\u0430\u0433\u0443\u0443 \u0442\u043E\u0445\u0438\u0440\u0443\u0443\u043B\u0441\u0430\u043D. <a href="licenses/THIRD_PARTY_NOTICES.md">\u041B\u0438\u0446\u0435\u043D\u0437\u04AF\u04AF\u0434</a></footer>
     </details>
   </main>

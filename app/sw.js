@@ -1,7 +1,7 @@
 // Offline copy of the game for the web app ("add to home screen"). build/build.mjs fills in
 // VERSION (a hash of the built files) and FILES, so every new build replaces the phone's copy on
 // its next visit with internet; nothing to bump by hand. Not used by the Android app (file://).
-const VERSION = "57a983a71696";
+const VERSION = "bbf915078135";
 const FILES = ["./","./apple-touch-icon.png","./bank.js","./fonts/andika-cyrillic-400-normal.woff2","./fonts/andika-cyrillic-700-normal.woff2","./fonts/andika-cyrillic-ext-400-normal.woff2","./fonts/andika-cyrillic-ext-700-normal.woff2","./fonts/andika-latin-400-normal.woff2","./fonts/andika-latin-700-normal.woff2","./icon-192.png","./icon-32.png","./icon-512.png","./index.html","./kids.css","./kids.js","./licenses/LICENSE-Andika.txt","./licenses/LICENSE-dictionary.txt","./licenses/LICENSE-hunspell-wasm-wrapper.txt","./licenses/LICENSE-mn-spellcheck.txt","./licenses/THIRD_PARTY_NOTICES.md","./manifest.webmanifest","./spelling.html","./spelling.js"];
 const CACHE = "zov-biche-" + VERSION;
 
